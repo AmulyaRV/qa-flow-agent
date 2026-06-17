@@ -15,7 +15,9 @@ const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL
 app.use(cors());
 app.use(express.json());
 app.use(express.static("."));
-
+app.get("/", (req, res) => {
+  res.sendFile(__dirname + "/index.html");
+});
 app.post("/generate", async (req, res) => {
   try {
     const { prompt } = req.body;

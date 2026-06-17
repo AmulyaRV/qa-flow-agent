@@ -8,7 +8,23 @@
   ],
   "routes": [
     {
-      "src": "/(.*)",
+      "src": "/generate",
+      "dest": "server.js"
+    },
+    {
+      "src": "/index.html",
+      "dest": "server.js"
+    },
+    {
+      "src": "/style.css",
+      "dest": "server.js"
+    },
+    {
+      "src": "/app.js",
+      "dest": "server.js"
+    },
+    {
+      "src": "/",
       "dest": "server.js"
     }
   ]
