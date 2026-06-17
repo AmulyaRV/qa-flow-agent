@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QA Flow Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="container">
+
+      <!-- Header -->
+      <div class="header">
+        <h1>QA Flow Generator</h1>
+        <p>Paste your software requirements and get structured test flows instantly.</p>
+      </div>
+
+      <!-- Input Section -->
+      <div class="card">
+        <label class="label">Requirements</label>
+        <textarea
+          id="requirementsInput"
+          placeholder="Paste your requirements here...
+Example: Users should be able to sign up with email and password. Email must be unique. Password must be at least 8 characters."
+        ></textarea>
+
+        <!-- Format Selector -->
+        <div class="format-row">
+          <span class="format-label">Output format:</span>
+          <div class="format-options">
+            <button class="format-btn active" data-format="structured">Structured flows</button>
+            <button class="format-btn" data-format="playwright">Playwright code</button>
+            <button class="format-btn" data-format="gherkin">Gherkin / BDD</button>
+          </div>
+        </div>
+
+        <button class="generate-btn" id="generateBtn">
+          Generate Test Flows
+        </button>
+      </div>
+
+      <!-- Status Message -->
+      <div class="status" id="status"></div>
+
+      <!-- Results Section -->
+      <div id="results"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
